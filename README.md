@@ -1,14 +1,11 @@
 # C₁₆H₁₀N₂O₂ — Henry, dyed indigo
 
-**C₁₆H₁₀N₂O₂** is indigo dye, and this is the **Indigo2** (board code **IP28**, R10000) fork of Henry
-([henry-the-wannabe-ip22-soc](https://github.com/dsheffie/henry-the-wannabe-ip22-soc), the `upstream`
-remote).  It differs from Henry in what it builds:
+> **This fork has moved into Henry.**  The Indigo2 (IP28, R10000 only) board is now a build
+> configuration of [henry-the-wannabe-ip22-soc](https://github.com/dsheffie/henry-the-wannabe-ip22-soc):
+> `make IP28=1` (henry_tb), `IP28=1 ./gen_mipscore.sh`, `IP28=1 f2/setup_cl.sh` (AWS F2).  See
+> `docs/ip28-bringup.md` there.  This repository is archived and no longer updated.
 
-- the r9999 core is built with **`ENABLE_R10000`** (`gen_mipscore.sh`'s default `SV2V_DEFINES`, and
-  `sim/Makefile`): 44-bit virtual addresses, a 64-entry JTLB, 31-bit TLB physical addresses and all of
-  MIPS IV.  r9999 itself is unchanged; its `machine.vh` defaults to the R4400.
-- the IP28 board model (INT2 remapped onto INT3, the cascaded 8254 on IP4/IP5, the 93CS56 EEPROM, the
-  second WD33C93, MC rev D, memory at 0x20000000) is still to come; indysim's `--ip28` is the reference.
+**C₁₆H₁₀N₂O₂** is indigo dye, and this was the **Indigo2** (board code **IP28**, R10000) fork of Henry.
 
 Everything below is Henry's README.
 
